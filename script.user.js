@@ -14,7 +14,7 @@
   'use strict';
 
   // ── CONFIG — change SERVER_URL to your DigitalOcean IP or domain ───────────
-  const SERVER_URL = 'https://YOUR-DO-IP-OR-DOMAIN';
+  const SERVER_URL = 'https://stake-connect-app-qsn8e.ondigitalocean.app';
   const WS_URL = SERVER_URL.replace(/^http/, 'ws');
   // ────────────────────────────────────────────────────────────────────────────
 
